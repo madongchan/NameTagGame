@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - FireBall
+  - Pencil
+  - RoundKey
+  - TriangleKey
+  - SquareKey
+  - BroomStick
+  - BroomCollider
+  - LeftGround
+  - RightGround
+  - FinalGround
+  - Bubble
+  - Word
+  - Boss_Stage1
+  - paper_Stage3
+  - Wind
+  - Scissors
+  - PlayerRed
+  - PlayerGreen
+  - PlayerBlue
+  - redpaperbunch
+  - greenpaperbunch
+  - bluepaperbunch
+  - leftWall
+  - rightWall
+  - upWall
+  - JumpAttack
+  - CutRange
+  - bgCollider
+  - Boss
+  - Chalk
+  - stage4Ground
+  - Plug
+  - border
+  - WindRange
+  - attackChalk
+  - Bos2Stage
+  - Items
+  - redwall
+  - greenwall
+  - bluewall
+  - colorwall_Stage3
+  - BossBulletPosition_Stage3
+  - clip_Stage3
+  - redswape
+  - greenswape
+  - blueswape
+  - DustArea
+  - PlatForm
+  - FloorEnemy
+  - Obstacles
+  - Hurricane
+  - FlyObstacle
+  - heartItem
+  - tapeItem
+  - coatItem
+  - a4BoxItem
+  - norGoal
+  - bossGoal
+  - enemy
+  - PickHeart
+  - tapeItemFollow
+  - BossHole
+  - CandyPeel
+  - startPos
+  - endPos
+  - TimeTag
+  - Asphalt
+  - glueweb
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Ground
+  - Wall
+  - Platform
+  - Ignore Obstacle
+  - Monster
+  - Dead
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: TotheBack
+    uniqueID: 3440269815
+    locked: 0
+  - name: 6th
+    uniqueID: 345072399
+    locked: 0
+  - name: 5th
+    uniqueID: 2100640035
+    locked: 0
+  - name: 4th
+    uniqueID: 1040815353
+    locked: 0
+  - name: 3rd
+    uniqueID: 3944174173
+    locked: 0
+  - name: 2nd
+    uniqueID: 3828901759
+    locked: 0
+  - name: 1st
+    uniqueID: 1350942719
+    locked: 0
+  - name: To the Front
+    uniqueID: 1489749551
+    locked: 0
+  - name: Coat
+    uniqueID: 1784087529
+    locked: 0
+  - name: A4Item
+    uniqueID: 1444106235
+    locked: 0

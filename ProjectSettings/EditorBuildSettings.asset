@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: aa4575ebe70914049abdb4ab4d0a066c
+  - enabled: 1
+    path: Assets/Scenes/OpeningCutScene.unity
+    guid: 01b063dd99e57524ca3f8e592b059dae
+  - enabled: 1
+    path: Assets/Scenes/LobbyRoom.unity
+    guid: 9f1b2a82829502848b9cf473120df373
+  - enabled: 1
+    path: Assets/Scenes/Stage1/CutScene_nor_Stage1.unity
+    guid: 8f762bb52c3ff8c4cbbd1bc4afa37b70
+  - enabled: 1
+    path: Assets/Scenes/Stage1/nor_Stage1.unity
+    guid: 24622c3ceb2df114a884e852b01dbfab
+  - enabled: 1
+    path: Assets/Scenes/Stage1/CutScene_bos_Stage1.unity
+    guid: 6c401ed261bed2546af859937d847174
+  - enabled: 1
+    path: Assets/Scenes/Stage1/bos_Stage1.unity
+    guid: 810a26d6195710e4fb42cbf7effccb9a
+  - enabled: 1
+    path: Assets/Scenes/Stage4/bos2_Stage4.unity
+    guid: f066a8fc176c31147886d2ebf54f542b
+  - enabled: 1
+    path: Assets/Scenes/Stage4/bos_Stage4.unity
+    guid: f2b66e8ec6e67094195ccb381b33ee01
+  - enabled: 1
+    path: Assets/Scenes/Stage4/CutScene_bos_Stage4.unity
+    guid: e08424200282b2e408efcf8dd78fe93e
+  - enabled: 1
+    path: Assets/Scenes/Stage4/CutScene_nor_Stage4.unity
+    guid: 171f9cacd84337549ae90cd7f84619c4
+  - enabled: 1
+    path: Assets/Scenes/Stage4/nor_Stage4.unity
+    guid: 8d8b762de66226f409e1b9316db58d70
+  - enabled: 1
+    path: Assets/Scenes/Stage3/bos_Stage3.unity
+    guid: e2656b86b5d56fa42a8d2e8d804b37cf
+  - enabled: 1
+    path: Assets/Scenes/Stage3/CutScene_bos_Stage3.unity
+    guid: 300c0f35a0959a0468afdd66985cbcb4
+  - enabled: 1
+    path: Assets/Scenes/Stage3/CutScene_nor_Stage3.unity
+    guid: 5cb71152896662c45b4e8e198207993e
+  - enabled: 1
+    path: Assets/Scenes/Stage3/nor_Stage3.unity
+    guid: 164606bd5a52f234d9387e689590c7d2
+  - enabled: 1
+    path: Assets/Scenes/Stage2/CutScene_nor_Stage2.unity
+    guid: 42fcc5b2f4be8184ab786fcef0c4d973
+  - enabled: 1
+    path: Assets/Scenes/Stage2/nor_Stage2.unity
+    guid: 21b640d1be9c3de479280870de4e71cd
+  - enabled: 1
+    path: Assets/Scenes/Stage2/CutScene_bos_Stage2.unity
+    guid: febbe3cf4cd09ee47b82aba246c24f39
+  - enabled: 1
+    path: Assets/Scenes/Stage2/bos_Stage2.unity
+    guid: bd94db1653b010d4e9dc1479918c6657
+  - enabled: 1
+    path: Assets/Scenes/EndingCutScene.unity
+    guid: 4c953131f0cd34541ac28542221e7ed5
+  m_configObjects: {}
